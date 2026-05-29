@@ -1,4 +1,4 @@
-#Smart Irrigation System for Precision Farming
+Smart Irrigation System for Precision Farming
 Engineered an automated sensor-driven irrigation system to enhance water usage in rice farming and
 reduce manual intervention.
 Tools/Technologies Used: Arduino UNO, L293 Motor Driver, Relay Driver, Custom PCB Design, Moisture
